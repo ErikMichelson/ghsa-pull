@@ -82,6 +82,13 @@ go build -o dist/ghsa-pull cmd/ghsa-pull.go
 
 The project uses standard Go formatting, vet and tests.
 
+## Privacy
+
+This tool catches errors and exceptions and reports them anonymously to the developer using a self-hosted Sentry
+instance. PII is stripped and other identifiable information removed before sending.
+You can opt out by setting the environment variable `DO_NOT_TRACK=1`, following [donottrack.sh](https://donottrack.sh/)
+recommendation.
+
 ## License
 
 Written by Erik Michelson, 2026.

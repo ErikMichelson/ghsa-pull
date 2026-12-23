@@ -36,12 +36,14 @@ jobs:
 
       - name: Build
         shell: bash
+        env:
+          SENTRY_DSN: ${{ secrets.SENTRY_DSN }}
         run: |
           mkdir -p dist
           binary=ghsa-pull
           if [ "$GOOS" = windows ]; then binary="$binary.exe"; fi
           version="$(git describe --tags --always)"
-          go build -trimpath -ldflags "-X github.com/ErikMichelson/ghsa-pull/internal/version.Version=$version" -o "dist/$binary" cmd/ghsa-pull.go
+          go build -trimpath -ldflags "-X github.com/ErikMichelson/ghsa-pull/internal/version.Version=$version -X github.com/ErikMichelson/ghsa-pull/internal/reporting.DSN=$SENTRY_DSN" -o "dist/$binary" cmd/ghsa-pull.go
 
       - uses: actions/upload-artifact@v4
         with:
