@@ -2,6 +2,15 @@
 
 **CLI to download GitHub security reports to a local directory for further processing.**
 
+[![Linux | amd64](https://img.shields.io/badge/Linux-amd64-blue)](https://nightly.link/ErikMichelson/ghsa-pull/workflows/build/main/ghsa-pull-linux-amd64.zip)
+[![Linux | arm64](https://img.shields.io/badge/Linux-arm64-orange)](https://nightly.link/ErikMichelson/ghsa-pull/workflows/build/main/ghsa-pull-linux-arm64.zip)
+[![macOS | amd64](https://img.shields.io/badge/macOS-amd64-blue)](https://nightly.link/ErikMichelson/ghsa-pull/workflows/build/main/ghsa-pull-darwin-amd64.zip)
+[![macOS | arm64](https://img.shields.io/badge/macOS-arm64-orange)](https://nightly.link/ErikMichelson/ghsa-pull/workflows/build/main/ghsa-pull-darwin-arm64.zip)
+[![Windows | amd64](https://img.shields.io/badge/Windows-amd64-blue)](https://nightly.link/ErikMichelson/ghsa-pull/workflows/build/main/ghsa-pull-windows-amd64.zip)
+[![Windows | arm64](https://img.shields.io/badge/Windows-arm64-orange)](https://nightly.link/ErikMichelson/ghsa-pull/workflows/build/main/ghsa-pull-windows-arm64.zip)
+
+Downloads are ZIP artifacts from the latest successful build on `main`, served via nightly.link.
+
 This can be done using some cURL calls and the GitHub API directly as well, there's no magic inside, it's just a small little helping wrapper.
 
 ## Why?
