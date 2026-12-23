@@ -4,6 +4,9 @@ on:
   push:
   pull_request:
 
+env:
+  GIT_DEFAULT_HASH: sha256
+
 jobs:
   reuse:
     runs-on: ubuntu-latest

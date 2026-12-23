@@ -73,7 +73,8 @@ Original Markdown report
 
 ## Development
 
-This tool uses the standard Go toolchain and requires at least Go 1.26.
+This tool uses the standard Go toolchain and requires at least Go 1.26.  
+The repository uses modern SHA256 hashing for Git, this requires a modern git version.
 
 ```sh
 go build -o dist/ghsa-pull cmd/ghsa-pull.go
