@@ -1,0 +1,23 @@
+version = 1
+SPDX-PackageName = "ghsa-pull"
+SPDX-PackageSupplier = "Erik Michelson <github@erik.michelson.eu>"
+SPDX-PackageDownloadLocation = "https://github.com/ErikMichelson/ghsa-pull"
+
+[[annotations]]
+path = [
+    ".github/workflows/*",
+    "go.mod",
+    "go.sum",
+    ".gitignore"
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Erik Michelson"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = [
+    "README.md"
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Erik Michelson"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
